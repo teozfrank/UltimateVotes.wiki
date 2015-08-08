@@ -1,3 +1,5 @@
+This guide is **NOT** complete yet and is yet to include more examples.
+
 This page is to how to configure rewards.
 First open rewards.yml and edit with notepad++ or simular.
 Each reward has a list of commands to be ran. Within these commands you can add certain triggers such as a % chance reward or a timed command.
