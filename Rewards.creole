@@ -1,0 +1,64 @@
+This page is to how to configure rewards.
+First open rewards.yml and edit with notepad++ or simular.
+Each reward has a list of commands to be ran. Within these commands you can add certain triggers such as a % chance reward or a timed command.
+
+=====================================================================
+Some important notes on rewards and how they work:A player votes, if they are online they are rewarded. 
+If they vote on a bungeecord server and are online they are rewarded on the server they are online on according to the rewards.yml for that server.
+If they are not online they are rewarded the next time they join the game, unless reward claiming is turned on where they must use the claim command to claim there rewards. 
+This can be toggled in the config.yml under useclaimcommand, this is disabled by default.  
+When a player votes on a bungeecord server they get one reward, not one per server. 
+This will not be changed.After editing any of the rewards save your changes to the rewards.yml and run /uv reload and /uv restart in order. 
+Please note that if any pending timed commands at the time you restart the plugin they will be forced to be run so be careful.
+=====================================================================
+Reward Command types:
+
+There are several different types of reward command types and are defined by the characters provided before the command itself. This is parsed and dealt with by the plugin and can be used in both repeating and cumulative rewards:
+
+* Normal reward commands:These are ran depending on where they are placed. If they are placed in repeating rewards they are ran regardless every time a player votes nothing is changed in the execution of these commands they are run as is.
+
+Example: 
+* 'give %player% 1 1'
+
+% chance reward commands / lucky reward commands:
+
+*These are ran on a % chance defined by a / with a ; before the actual command. You can set a 1 in 50 chance or 1 in 10 chance or 5 in 5000 chance etc etc before a command is ran.
+
+Example:'1/100;give %player% 1 1'
+
+Breakdown of command:1/100 is the chance. ; is the seperator charactor, everything to the right of this is the command that should be ran.
+
+give %player% 1 1 this is the actual command ran if the chance passes.
+
+Time reward commands:
+* These commands are ran after a certain amount of time after they have been triggered. The time is in minutes. If the server is restarted before the commands expire they will be forced to be ran. Timed commands do not persist on restart / reloads of the server and or plugin.
+
+Example:
+* '10;manudelp %player% essentials.fly'
+
+Breakdown of command:
+
+10 is the time in minutes that the command will expire.
+; is the seperator charactor, everything to the right of this is the command that should be ran.manudelp %player% essentials.fly this is the actual command ran if the chance passes, in this case it will remove the fly permission from the player after 10 minutes once triggered.
+
+There are two main types of rewards:
+
+* Repeating rewards
+* Cumulative rewards.
+
+Both can be ran world specific or non specific. Rewards per world must be enabled / disabled accordingly, in the config.yml.
+Some notes on world specific cumulative rewards;
+* The plugin does NOT keep count of how many votes a player has per world, it only counts an overall count for that month, so a player will only be rewarded once.
+
+Repeating rewards:
+* Rewards that are given to players every time they vote depending on the type of reward and world go under repeating rewards.
+
+Non world specific:
+Here is an example of repeating rewards regardless of what world the player is in.
+
+rewardsbyworld has to be set to false in the config.yml (default)
+
+You can have as many rewards as you like in the list as well as worlds.
+
+Comulitive rewards:
+* Comulitive rewards that are given to players when they reach a certain amount of votes in a month. These can either be world specific or not.
