@@ -55,10 +55,10 @@ Some notes on world specific cumulative rewards;
 **Repeating rewards:**
 * Rewards that are given to players every time they vote depending on the type of reward and world go under repeating rewards.
 
-Non world specific:
+**Non world specific:**
 Here is an example of repeating rewards regardless of what world the player is in.
 
-rewardsbyworld has to be set to false in the config.yml (default)
+**rewardsbyworld** has to be set to **false** in the config.yml (default)
 
 You can have as many rewards as you like in the list as well as worlds.
 
@@ -69,6 +69,61 @@ repeatingrewards:
         -'give %player% 18 1'
 }}}
 
+The above example will give a player 1 wool and 1 oak leaves to a player every time they are rewarded.
+
+**World specific:**
+Here is an example of repeating rewards in an example world a player is in.
+
+**rewardsbyworld** has to be set to **true** in the config.yml 
+
+You can have as many rewards as you like in the list.
+{{{
+repeatingrewards:
+    ExampleWorld:
+        -'give %player% 35 1'
+        -'give %player% 18 1'
+}}}
+
+The above example will give a player 1 wool and 1 oak leaves to a player every time they are rewarded and in the world ExampleWorld.
+
+
 
 **Comulitive rewards:**
 * Comulitive rewards that are given to players when they reach a certain amount of votes in a month. These can either be world specific or not.
+
+**Non World Specific:**
+
+Here is an example of non world specific comulitive rewards:
+
+{{{
+rewards:
+  10:
+    - 'give %player% 17 1'
+    - 'give %player% 20 2'
+    - 'say %player% has reached 10 votes'
+  21:
+    - 'give %player% 260 1'
+  29:
+    - 'give %player% 38 1'
+}}}
+
+The above example will reward a player once they reach 10 votes, 21 votes and 29 votes. This can be changed to any vote amount and the list of commands are ran when the player reaches this vote amount.
+
+**World Specific:**
+
+Here is an example of world specific comulitive rewards:
+
+{{{
+rewards:
+  ExampleWorld:
+      10:
+        - 'give %player% 6 1'
+        - 'say %player% has reached 10 votes'
+      21:
+        - 'give %player% 260 1'
+      29:
+        - 'give %player% 38 1'
+}}}
+
+
+The above example will reward a player once they reach 10 votes, 21 votes and 29 votes when they are in the world ExampleWorld at the time of being rewarded. This can be changed to any vote amount and the list of commands are ran when the player reaches this vote amount.
