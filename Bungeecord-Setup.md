@@ -1,5 +1,7 @@
 This is the setup guide for UltimateVotes for a Bungeecord network.
 
+# Setting up the Bungeecord plugin
+
 First download the latest version of UltimateVotes from here: https://www.spigotmc.org/resources/ultimatevotes-1-8-8-spigot-bungeecord-uuid.516/
 
 Second, download the required dependencies:
