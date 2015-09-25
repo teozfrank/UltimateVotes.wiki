@@ -30,7 +30,17 @@ To test voting you can use this website to test is the plugin working: https://w
 
 Enter your ip of your server, the port and public key from your BungeeVote settings. 
 
-NOTE: if you are moving from a votifier setup to BungeeVote setup you can copy the contents of the votifier folder over to the BungeeVote and restart your bungeecord instance. This will setup BungeeVote to use the same ip, port, public and private key pairs you used in the past.
+**NOTE:** if you are moving from a votifier setup to BungeeVote setup you can copy the contents of the votifier folder over to the BungeeVote and restart your bungeecord instance. This will setup BungeeVote to use the same ip, port, public and private key pairs you used in the past.
 
 The next step is to setup your rewards, please check out the rewards setup guide to get started.
+
+**Common problems:**
+
+* Incorrect MySQL details - Please check and verify that your mysql details are correct and to enclose them in single quotes.
+* Incorrect permissions - Please make sure you have the correct permissions to use the plugin.
+* Missing dependencies - Please make sure you have all the required dependencies installed for the plugin.
+* Closed BungeeVote / votifier port - Please make sure the port you are using for votifier is open and allows connections to your server externally. (8192 default)
+
+**Please make sure you have checked the above common problems before reporting them.**
+
 
