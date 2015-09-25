@@ -1,0 +1,34 @@
+This is the setup guide for UltimateVotes for a Bungeecord network.
+
+First download the latest version of UltimateVotes from here: https://www.spigotmc.org/resources/ultimatevotes-1-8-8-spigot-bungeecord-uuid.516/
+
+Second, download the required dependencies:
+
+1. Yamler: https://www.spigotmc.org/resources/yamler.315/
+2. BungeeVote: https://www.spigotmc.org/resources/bungeevote.929/
+
+1.Place UltimateVotesBungee.jar, Yamler.jar and BungeeVote.jar into your **Bungeecord plugins** folder.
+
+2.Start up your bungeecord instance. UltimateVotesBungee will create the default configuration file for the plugin. Next stop your bungeecord instance.
+
+3.Open up the config.yml for the plugin and change MySQLEnabled to true and fill out your MySQL details according to your setup.
+
+Each of the other bungeecord settings are explained in the comments of the config if you so wish to change them.
+
+4.Now start your bungeecord instance. The plugin will attempt to connect to your MySQL database and create the tables used for the plugin.
+
+# Bungeecord setup complete. Now to setup the Spigot plugin.
+
+1. Next copy UltimateVotes.jar to each connected spigot server to the bungeecord instance. You will also require **WorldEdit** to use the plugin. 
+2. Restart your spigot server. It will now create the default configs for the plugin.
+3. Edit config.yml and enter your mysql database settings. Change **mysql** to true and **loadonstartup** to true also.
+4. Restart your server and all going well the plugin will connect to the mysql database.
+
+To test voting you can use this website to test is the plugin working: https://www.minestatus.net/votifier/test
+
+Enter your ip of your server, the port and public key from your BungeeVote settings. 
+
+NOTE: if you are moving from a votifier setup to BungeeVote setup you can copy the contents of the votifier folder over to the BungeeVote and restart your bungeecord instance. This will setup BungeeVote to use the same ip, port, public and private key pairs you used in the past.
+
+The next step is to setup your rewards, please check out the rewards setup guide to get started.
+
