@@ -36,7 +36,7 @@ The next step is to setup your rewards, please check out the rewards setup guide
 
 **Common problems:**
 
-* Incorrect MySQL details - Please check and verify that your mysql details are correct and to enclose them in single quotes.
+* Incorrect MySQL details - Please check and verify that your mysql details are correct and to enclose them in single quotes (') not (").
 * Incorrect permissions - Please make sure you have the correct permissions to use the plugin.
 * Missing dependencies - Please make sure you have all the required dependencies installed for the plugin.
 * Closed BungeeVote / votifier port - Please make sure the port you are using for votifier is open and allows connections to your server externally. (8192 default)
