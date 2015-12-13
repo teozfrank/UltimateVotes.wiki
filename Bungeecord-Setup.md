@@ -23,7 +23,7 @@ Each of the other bungeecord settings are explained in the comments of the confi
 
 1. Next copy UltimateVotes.jar to each connected spigot server to the bungeecord instance. You will also require **WorldEdit** to use the plugin. 
 2. Restart your spigot server. It will now create the default configs for the plugin.
-3. Edit config.yml and enter your mysql database settings. Change **mysql** to true and **loadonstartup** to true also.
+3. Edit config.yml and enter your mysql database settings. Change **mysql** to true, **loadonstartup**  and **usingbungeecord** to true also.
 4. Restart your server and all going well the plugin will connect to the mysql database.
 
 To test voting you can use this website to test is the plugin working: https://www.minestatus.net/votifier/test
@@ -40,6 +40,7 @@ The next step is to setup your rewards, please check out the rewards setup guide
 * Incorrect permissions - Please make sure you have the correct permissions to use the plugin.
 * Missing dependencies - Please make sure you have all the required dependencies installed for the plugin.
 * Closed BungeeVote / votifier port - Please make sure the port you are using for votifier is open and allows connections to your server externally. (8192 default)
+* Incorrectly setup bungeecord / plugin. If you vote and you are using the claim command and you use /claim and it shows that you have 0 claims even though in the database it shows you have more than one or you dont get rewarded after voting, then you have setup your bungeecord instance incorrectly or you have not enabled bungeecord support in the plugin (set usingbungeecord to true in config.yml of each connected server instance using ultimatevotes). Please look on spigot for the correct installation of bungeecord. This is not my fault if you did not configure your bungeecord server correctly, this is your responsibility.
 
 **Please make sure you have checked the above common problems before reporting them.**
 
