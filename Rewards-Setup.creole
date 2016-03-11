@@ -27,6 +27,7 @@ Example:
 *These are ran on a % chance defined by a / with a ; before the actual command. You can set a 1 in 50 chance or 1 in 10 chance or 5 in 5000 chance etc etc before a command is ran.
 
 Example:'1/100;give %player% 1 1'
+Example with multiple commands: '1/100; give %player% 1 1;msg %player% you have receive a lucky reward!'
 
 Breakdown of command:1/100 is the chance. ; is the seperator charactor, everything to the right of this is the command that should be ran.
 
