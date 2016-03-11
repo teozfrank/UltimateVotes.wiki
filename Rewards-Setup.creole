@@ -26,10 +26,12 @@ Example:
 
 *These are ran on a % chance defined by a / with a ; before the actual command. You can set a 1 in 50 chance or 1 in 10 chance or 5 in 5000 chance etc etc before a command is ran.
 
-Example:'1/100;give %player% 1 1'
-Example with multiple commands: '1/100; give %player% 1 1;msg %player% you have receive a lucky reward!'
+Example:
+* '1/100;give %player% 1 1'
+Example with multiple commands: (Version 1.4.18.0+)
+* '1/100; give %player% 1 1;msg %player% you have receive a lucky reward!'
 
-Breakdown of command:1/100 is the chance. ; is the seperator charactor, everything to the right of this is the command that should be ran.
+Breakdown of command:1/100 is the chance. ; is the seperator charactor, everything to the right of this is the command that should be ran. You can also add additional commands to be ran by seperating them with a ; as shown in the example with multiple commands above.
 
 give %player% 1 1 this is the actual command ran if the chance passes.
 
@@ -38,11 +40,13 @@ give %player% 1 1 this is the actual command ran if the chance passes.
 
 Example:
 * '10;manudelp %player% essentials.fly'
+Example with multiple commands: (Version 1.4.18.0+)
+* '10;give %player% 1 1;msg %player% you have receive a lucky reward!'
 
 Breakdown of command:
 
 10 is the time in minutes that the command will expire.
-; is the seperator charactor, everything to the right of this is the command that should be ran.manudelp %player% essentials.fly this is the actual command ran if the chance passes, in this case it will remove the fly permission from the player after 10 minutes once triggered.
+; is the seperator charactor, everything to the right of this is the command that should be ran.manudelp %player% essentials.fly this is the actual command ran if the chance passes, in this case it will remove the fly permission from the player after 10 minutes once triggered. You can also add additional commands to be ran by seperating them with a ; as shown in the example with multiple commands above.
 
 There are two main types of rewards:
 
