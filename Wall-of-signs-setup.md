@@ -11,7 +11,7 @@ To setup the wall of signs:
 
 You should then get a inital message on the center sign saying UltimateVotes followed by the version number.
 
-![Sign wall](http://i.imgur.com/mdrIf9A.png)
+![Sign wall](http://i.imgur.com/ql76V2N.png)
 
 The wall of signs should look simular to this:
 
