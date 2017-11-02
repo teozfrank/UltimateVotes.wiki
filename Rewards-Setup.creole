@@ -10,7 +10,7 @@ If they vote on a bungeecord server and are online they are rewarded on the serv
 If they are not online they are rewarded the next time they join the game, unless reward claiming is turned on where they must use the claim command to claim there rewards. 
 This can be toggled in the config.yml under useclaimcommand, this is disabled by default.  
 When a player votes on a bungeecord server they get one reward, not one per server. 
-This will not be changed.After editing any of the rewards save your changes to the rewards.yml and run /uv reload and /uv restart in order. 
+This will not be changed.After editing any of the rewards save your changes to the rewards.yml and run /uv reload and /uv restart in order to see the changes. 
 Please note that if any pending timed commands at the time you restart the plugin they will be forced to be run so be careful.
 =====================================================================
 **Reward Command types:**
@@ -93,8 +93,8 @@ The above example will give a player 1 wool and 1 oak leaves to a player every t
 
 
 
-**Comulitive rewards:**
-* Comulitive rewards that are given to players when they reach a certain amount of votes in a month. These can either be world specific or not.
+**Cumulitive rewards:**
+* Cumulitive rewards that are given to players when they reach a certain amount of votes in a month. These can either be world specific or not.
 
 **Non World Specific:**
 
