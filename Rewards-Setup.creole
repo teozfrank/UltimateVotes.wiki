@@ -93,8 +93,8 @@ The above example will give a player 1 wool and 1 oak leaves to a player every t
 
 
 
-**Cumulitive rewards:**
-* Cumulitive rewards that are given to players when they reach a certain amount of votes in a month. These can either be world specific or not.
+**Cumulative rewards: (Based on the Monthly Votes table not All Votes)**
+* Cumulative rewards that are given to players when they reach a certain amount of votes in a month. These can either be world specific or not.
 
 **Non World Specific:**
 
