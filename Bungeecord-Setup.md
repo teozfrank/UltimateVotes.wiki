@@ -26,7 +26,7 @@ Each of the other bungeecord settings are explained in the comments of the confi
 3. Edit config.yml and enter your mysql database settings. Change **mysql** to true, **loadonstartup**  and **usingbungeecord** to true also.
 4. Restart your server and all going well the plugin will connect to the mysql database.
 
-To test voting you can use this website to test is the plugin working: https://www.minestatus.net/votifier/test
+To test voting you can use this website to test is the plugin working: https://mctools.org/votifier-tester
 
 Enter your ip of your server, the port and public key from your BungeeVote settings. 
 
