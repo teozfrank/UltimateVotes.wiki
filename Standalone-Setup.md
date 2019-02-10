@@ -11,7 +11,7 @@ You will need the following plugins to use UltimateVotes on a standalone server:
   3. Edit **config.yml** for ultimatevotes and enter your mysql database settings. Change mysql and load on startup to **true**.
   4. Restart your server and all going well the plugin will connect to the mysql database and create the tables required for it.
 
-To test voting you can use this website to test is the plugin working: https://www.minestatus.net/votifier/test
+To test voting you can use this website to test is the plugin working: https://mctools.org/votifier-tester
 
 Enter your ip of your server, the port and public key from your Votifier settings. 
 
