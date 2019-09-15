@@ -1,4 +1,6 @@
-Player Commands and permissions:
+# Spigot Plugin Permissions:
+
+## Player Commands and permissions:
 Commands:
 
     /vote - Brings up this the vote command menu.
@@ -20,3 +22,19 @@ Permissions:
     ultimatevotes.player.mytop - allows a player to view their monthly voters.
     ultimatevotes.player.myalltime - allows a player to view their all time votes.
     ultimatevotes.player.sites - allows a player to view the voting sites.
+
+# Bungee Plugin Permissions:
+Commands:
+
+    /uvb - brings up command menu
+    /uvb addtestvote <player> - add to add a test vote for a player
+    /uvb reward <player> - Attempt to reward an online player using bungeecord communication.
+    (they need to have unclaimed votes)
+    /uvb convert <playername> - get the UUID of a player
+    /uvb addtestvote <playername> - add a test vote for a player
+    /uvb broadcast <message> - broadcasts a message to all connected bungeecord servers
+
+Permissions:
+
+    ultimatevotesbungee.admin - Only give to trusted players!
+
