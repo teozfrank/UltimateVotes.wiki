@@ -40,7 +40,7 @@ The next step is to setup your rewards, please check out the rewards setup guide
 * Incorrect permissions - Please make sure you have the correct permissions to use the plugin.
 * Missing dependencies - Please make sure you have all the required dependencies installed for the plugin.
 * Closed BungeeVote / votifier port - Please make sure the port you are using for votifier is open and allows connections to your server externally. (8192 default)
-* Incorrectly setup bungeecord / plugin. If you vote and you are using the claim command and you use /claim and it shows that you have 0 claims even though in the database it shows you have more than one or you dont get rewarded after voting, then you have setup your bungeecord instance incorrectly or you have not enabled bungeecord support in the plugin (set usingbungeecord to true in config.yml of each connected server instance using ultimatevotes AND bungeecord is set to true in the spigot.yml configuration file in the main server folder). 
+* Incorrectly setup bungeecord / plugin. If you vote and you are using the claim command and you use /claim and it shows that you have 0 claims even though in the database it shows you have more than one or you dont get rewarded after voting, then you may have setup your bungeecord instance incorrectly or you have not enabled bungeecord support in the plugin (set usingbungeecord to true in config.yml of each connected server instance using ultimatevotes AND bungeecord is set to true in the spigot.yml configuration file in the main server folder). 
 
 **Please make sure you have checked the above common problems before reporting them.**
 
