@@ -8,7 +8,7 @@ You will need the following plugins to use UltimateVotes on a standalone server:
 
   1. Copy all three plugins into your plugins folder.
   2. Restart your spigot server. It will now create the default configs for the plugin.
-  3. Edit **config.yml** for ultimatevotes and enter your mysql database settings. Change mysql and load on startup to **true**.
+  3. Edit **config.yml** for ultimatevotes and enter your mysql database settings. Change mysql and load on startup to **true**.Please note: The database needs to exist as the plugin will not create it.
   4. Restart your server and all going well the plugin will connect to the mysql database and create the tables required for it.
 
 To test voting you can use this website to test is the plugin working: https://mctools.org/votifier-tester
