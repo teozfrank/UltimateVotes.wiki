@@ -13,7 +13,7 @@ Second, download the required dependencies:
 
 2.Start up your bungeecord instance. UltimateVotesBungee will create the default configuration file for the plugin. Next stop your bungeecord instance.
 
-3.Open up the config.yml for the plugin and change MySQLEnabled to true and fill out your MySQL details according to your setup.
+3.Open up the config.yml for the plugin and change MySQLEnabled to true and fill out your MySQL details according to your setup.**Please note:** The database needs to exist as the plugin will not create it.
 
 Each of the other bungeecord settings are explained in the comments of the config if you so wish to change them.
 
