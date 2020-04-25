@@ -7,7 +7,7 @@ First download the latest version of UltimateVotes from here: https://www.spigot
 Second, download the required dependencies:
 
 1. Yamler: https://www.spigotmc.org/resources/yamler.315/
-2. BungeeVote: https://www.spigotmc.org/resources/bungeevote.929/
+2. NuVotifier: https://www.spigotmc.org/resources/nuvotifier.13449/
 
 1.Place UltimateVotesBungee.jar, Yamler.jar and BungeeVote.jar into your **Bungeecord plugins** folder.
 
@@ -28,9 +28,9 @@ Each of the other bungeecord settings are explained in the comments of the confi
 
 To test voting you can use this website to test is the plugin working: https://mctools.org/votifier-tester
 
-Enter your ip of your server, the port and public key from your BungeeVote settings. 
+Enter your ip of your server, the port and public key from your NuVotifier settings. 
 
-**NOTE:** if you are moving from a votifier setup to BungeeVote setup you can copy the contents of the votifier folder over to the BungeeVote and restart your bungeecord instance. This will setup BungeeVote to use the same ip, port, public and private key pairs you used in the past.
+**NOTE:** if you are moving from a votifier setup to NuVotifier setup you can copy the contents of the votifier folder over to the NuVotifier and restart your bungeecord instance. This will setup NuVotifier to use the same ip, port, public and private key pairs you used in the past.
 
 The next step is to setup your rewards, please check out the rewards setup guide to get started.
 
