@@ -2,12 +2,18 @@ This is the setup guide for UltimateVotes for a Bungeecord network.
 
 # Setting up the Bungeecord plugin
 
+**Prerequisites:**
+
+Please ensure you have removed any existing installations of Votifier from your spigot servers, it is not required.
+
 First download the latest version of UltimateVotes from here: https://www.spigotmc.org/resources/ultimatevotes-1-8-8-spigot-bungeecord-uuid.516/
 
 Second, download the required dependencies:
 
 1. Yamler: https://www.spigotmc.org/resources/yamler.315/
 2. NuVotifier: https://www.spigotmc.org/resources/nuvotifier.13449/
+
+**Installation:**
 
 1.Place UltimateVotesBungee.jar, Yamler.jar and BungeeVote.jar into your **Bungeecord plugins** folder.
 
