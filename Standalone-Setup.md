@@ -4,7 +4,7 @@ You will need the following plugins to use UltimateVotes on a standalone server:
 
     -> UltimateVotes
     -> WorldEdit
-    -> Votifier
+    -> Votifier / NuVotifier
 
   1. Copy all three plugins into your plugins folder.
   2. Restart your spigot server. It will now create the default configs for the plugin.
@@ -18,7 +18,7 @@ Enter your ip of your server, the port and public key from your Votifier setting
 The next step is to setup your rewards, please check out the rewards setup guide to get started.
 
 **Common problems:**
-
+* YML config parsing error. If you are new to editing YML files please pass your modifications through this YML parser and ensure no errors otherwise their will be problems on the plugin when it tries to load a config file with parsing errors. https://yaml-online-parser.appspot.com/
     * Incorrect MySQL details - Please check and verify that your mysql details are correct and to enclose them in single quotes (') not (").
     * Incorrect permissions - Please make sure you have the correct permissions to use the plugin.
     * Missing dependencies - Please make sure you have all the required dependencies installed for the plugin.
