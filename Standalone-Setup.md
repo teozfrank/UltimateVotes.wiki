@@ -19,9 +19,9 @@ The next step is to setup your rewards, please check out the rewards setup guide
 
 **Common problems:**
 * YML config parsing error. If you are new to editing YML files please pass your modifications through this YML parser and ensure no errors otherwise their will be problems on the plugin when it tries to load a config file with parsing errors. https://yaml-online-parser.appspot.com/
-    * Incorrect MySQL details - Please check and verify that your mysql details are correct and to enclose them in single quotes (') not (").
-    * Incorrect permissions - Please make sure you have the correct permissions to use the plugin.
-    * Missing dependencies - Please make sure you have all the required dependencies installed for the plugin.
-    * Closed votifier port - Please make sure the port you are using for votifier is open and allows connections to your server externally. (8192 default)
+* Incorrect MySQL details - Please check and verify that your mysql details are correct and to enclose them in single quotes (') not (").
+* Incorrect permissions - Please make sure you have the correct permissions to use the plugin.
+* Missing dependencies - Please make sure you have all the required dependencies installed for the plugin.
+* Closed votifier port - Please make sure the port you are using for votifier is open and allows connections to your server externally. (8192 default) https://www.yougetsignal.com/tools/open-ports/
 
 **Please make sure you have checked the above common problems before reporting them.**
