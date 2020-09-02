@@ -35,7 +35,6 @@ As of 17/03/2020 this is the contents of the config.yml
         autoresetmonthlyvotes: false -> Set to true to automatically reset votes at the end of the month
         usingbungeecord: false -> Set to true when using a bungeecord network
 # Vote Cache
-        loadonstartup: false -> set to true to load top voters into top voter cache
         autoreloadvotesinterval: 12000 -> How often, in ticks to reload the top voters cache (12000/20)/60) = 10 mins
 # Broadcasts
         broadcast:
