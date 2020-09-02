@@ -3,7 +3,7 @@ This is how to setup UltimateVotes on a standalone server.
 You will need the following plugins to use UltimateVotes on a standalone server:
 
     -> UltimateVotes
-    -> WorldEdit
+    -> WorldEdit (Optional if you want to use the wall of signs feature)
     -> Votifier / NuVotifier
 
   1. Copy all three plugins into your plugins folder.
