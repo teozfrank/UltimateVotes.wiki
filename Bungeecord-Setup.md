@@ -29,9 +29,9 @@ Each of the other bungeecord settings are explained in the comments of the confi
 
 ### Please note: NuVotifer or Votifier is NOT required on the spigot servers. Please ignore nuvotifiers reccomendations to setup vote forwarding, this will cause problems!
 
-1. Next copy UltimateVotes.jar to each connected spigot server to the bungeecord instance. You will also require **WorldEdit** to use the plugin. 
+1. Next copy UltimateVotes.jar to each connected spigot server to the bungeecord instance. **WorldEdit** is optional if you want to use the sign wall feature of the plugin. 
 2. Restart your spigot server. It will now create the default configs for the plugin.
-3. Edit config.yml and enter your mysql database settings. Change **mysql** to true, **loadonstartup**  and **usingbungeecord** to true also.
+3. Edit config.yml and enter your mysql database settings. Change **mysql** to true, and **usingbungeecord** to true also.
 4. Restart your server and all going well the plugin will connect to the mysql database.
 
 To test voting you can use this website to test is the plugin working: https://mctools.org/votifier-tester
