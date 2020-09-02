@@ -1,9 +1,12 @@
-As of 17/03/2020 this is the contents of the config.yml
+As of 02/09/2020 this is the contents of the config.yml
 
 # General
     ultimatevotes:
-        configversion: 2.7 -> the config version, users are not to modify this.
+        configversion: 2.8 -> the config version, users are not to modify this.
         checkforupdates: true -> should the plugin check for updates to the plugin?
+        commands:
+             swapvotewithvotesites: false -> should we swap vote with vote sites? If true when a user uses /vote it 
+             will display vote sites instead of the normal command list.
 # MySQL
     mysql:
         enabled: false -> This needs to be enabled for any database connections
